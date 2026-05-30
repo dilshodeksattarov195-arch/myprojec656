@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "orderpalculate",
+        "uuid": 5834464,
+        "checksum": "k90t86"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
